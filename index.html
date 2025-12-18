@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmorBox - Catálogo Luxury 2024</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap');
+
+        :root {
+            --rojo-pasion: #D3122B;
+            --dorado-rosado: #E2B49A;
+            --rosa-suave: #FFF5F6;
+            --negro-lujo: #1A1A1A;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--rosa-suave);
+            color: var(--negro-lujo);
+        }
+
+        .font-luxury { font-family: 'Cinzel', serif; }
+        .font-script { font-family: 'Alex Brush', cursive; }
+
+        .gold-text {
+            background: linear-gradient(to right, #B8860B, #E2B49A, #B8860B);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-divider {
+            background: var(--rojo-pasion);
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 35.52l-1.45-1.32C13.4 29.5 10 26.42 10 22.65c0-3.08 2.42-5.5 5.5-5.5 1.74 0 3.41.81 4.5 2.09 1.09-1.28 2.76-2.09 4.5-2.09 3.08 0 5.5 2.42 5.5 5.5 0 3.77-3.4 6.85-8.55 11.55L20 35.52z' fill='%23E2B49A' fill-opacity='0.2'/%3E%3C/svg%3E");
+        }
+
+        .page-spread {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .product-img-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+
+        .product-img-container::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border: 1px solid rgba(226, 180, 154, 0.3);
+            margin: 10px;
+            pointer-events: none;
+        }
+
+        @media (min-width: 1024px) {
+            .dual-page {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 2px;
+                background-color: #f3f3f3; /* Línea divisoria central sutil */
+            }
+            .page { background: white; padding: 4rem; }
+        }
+
+        .btn-luxury {
+            border: 1px solid var(--dorado-rosado);
+            transition: all 0.3s ease;
+        }
+
+        .btn-luxury:hover {
+            background: var(--rojo-pasion);
+            color: white;
+            border-color: var(--rojo-pasion);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PORTADA -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center p-6 bg-white border-b-8 border-rose-100">
+        <div class="mb-8">
+            <h2 class="font-luxury text-4xl tracking-[0.3em] text-gray-900 mb-2">AMORBOX</h2>
+            <p class="font-script text-2xl text-rose-600">Detalles que enamoran</p>
+        </div>
+        
+        <div class="relative w-full max-w-4xl h-[500px] mb-12 group">
+            <div class="absolute inset-0 border-[15px] border-rose-50 -m-4 transition-all group-hover:m-0"></div>
+            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Arreglo AmorBox Principal" 
+                 class="w-full h-full object-cover shadow-2xl">
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 bg-white/90 backdrop-blur-sm px-12 py-6 shadow-xl">
+                <h1 class="font-luxury text-3xl md:text-5xl text-gray-900 tracking-tighter">
+                    Catálogo de Regalos <br> 
+                    <span class="text-rose-600">Románticos</span>
+                </h1>
+            </div>
+        </div>
+        
+        <div class="animate-bounce text-rose-300">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CHOCOLATES -->
+    <div class="section-divider py-12 text-center overflow-hidden">
+        <h2 class="font-script text-6xl text-white drop-shadow-lg">Chocolates</h2>
+        <p class="text-rose-100 font-luxury tracking-widest text-xs mt-2 italic">Dulces momentos grabados en el alma</p>
+    </div>
+
+    <div class="page-spread dual-page">
+        <!-- Página Izquierda -->
+        <div class="page">
+            <div class="grid grid-cols-1 gap-12">
+                <div class="product-card group">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1549007994-cb92ca714503?w=600" alt="Caja Corazón" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Cofre "Corazón Real"</h3>
+                    <p class="text-gray-500 text-sm mb-3">Deliciosos chocolates belgas que derriten corazones.</p>
+                    <span class="text-rose-600 font-bold text-lg">$35.00</span>
+                </div>
+                <div class="product-card group">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=600" alt="Trufas Premium" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Set de Trufas Artesanales</h3>
+                    <p class="text-gray-500 text-sm mb-3">Una explosión de cacao fino y frutos del bosque.</p>
+                    <span class="text-rose-600 font-bold text-lg">$28.00</span>
+                </div>
+            </div>
+        </div>
+        <!-- Página Derecha -->
+        <div class="page border-l border-gray-100">
+            <div class="grid grid-cols-1 gap-12">
+                <div class="product-card group">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=600" alt="Tablet Mensaje" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Tabletas con Mensaje</h3>
+                    <p class="text-gray-500 text-sm mb-3">Dile lo que sientes tallado en el más fino chocolate.</p>
+                    <span class="text-rose-600 font-bold text-lg">$15.00</span>
+                </div>
+                <div class="product-card group">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=600" alt="Chocolates y Rosas" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Dúo Pasión Gold</h3>
+                    <p class="text-gray-500 text-sm mb-3">Combinación de bombones dorados y mini rosas.</p>
+                    <span class="text-rose-600 font-bold text-lg">$45.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN PELUCHES -->
+    <div class="section-divider py-12 text-center mt-20">
+        <h2 class="font-script text-6xl text-white drop-shadow-lg">Peluches</h2>
+        <p class="text-rose-100 font-luxury tracking-widest text-xs mt-2 italic">Abrazos que trascienden distancias</p>
+    </div>
+
+    <div class="page-spread dual-page">
+        <div class="page">
+            <div class="grid grid-cols-1 gap-12">
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1559440666-37443d420791?w=600" alt="Oso Gigante" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Oso "Abrazo Infinito"</h3>
+                    <p class="text-gray-500 text-sm mb-3">Tiernos compañeros que abrazan por ti en cada momento.</p>
+                    <span class="text-rose-600 font-bold text-lg">$55.00</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1593414220166-085ca8023465?w=600" alt="Conejo Tierno" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Conejito "Seda Blanca"</h3>
+                    <p class="text-gray-500 text-sm mb-3">Textura extrasuave ideal para los más detallistas.</p>
+                    <span class="text-rose-600 font-bold text-lg">$24.00</span>
+                </div>
+            </div>
+        </div>
+        <div class="page border-l border-gray-100">
+            <div class="grid grid-cols-1 gap-12">
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?w=600" alt="Peluches Dúo" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Dúo "Amor de Pingüinos"</h3>
+                    <p class="text-gray-500 text-sm mb-3">La pareja perfecta para simbolizar su unión.</p>
+                    <span class="text-rose-600 font-bold text-lg">$38.00</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4 bg-rose-50 flex items-center justify-center">
+                        <div class="text-center p-6">
+                            <i class="fas fa-box-open text-rose-200 text-4xl mb-4"></i>
+                            <h3 class="font-luxury text-xl font-bold mb-1">Pack Regalo "Luz"</h3>
+                            <p class="text-gray-400 text-xs italic">Incluye caja de lujo AmorBox</p>
+                            <span class="text-rose-600 font-bold text-lg mt-2 block">+$10.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN BISUTERÍA -->
+    <div class="section-divider py-12 text-center mt-20">
+        <h2 class="font-script text-6xl text-white drop-shadow-lg">Bisutería</h2>
+        <p class="text-rose-100 font-luxury tracking-widest text-xs mt-2 italic">Destellos que duran para siempre</p>
+    </div>
+
+    <div class="page-spread dual-page mb-20">
+        <div class="page">
+            <div class="grid grid-cols-1 gap-12">
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600" alt="Collar Corazón" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Collar "Esencia Vital"</h3>
+                    <p class="text-gray-500 text-sm mb-3">Detalles brillantes que duran para siempre en plata fina.</p>
+                    <span class="text-rose-600 font-bold text-lg">$42.00</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600" alt="Pulsera Infinita" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Pulsera "Infinito Amor"</h3>
+                    <p class="text-gray-500 text-sm mb-3">Dorado rosado metálico con cristales incrustados.</p>
+                    <span class="text-rose-600 font-bold text-lg">$30.00</span>
+                </div>
+            </div>
+        </div>
+        <div class="page border-l border-gray-100">
+            <div class="grid grid-cols-1 gap-12">
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4 border-2 border-rose-100 p-2">
+                        <img src="https://images.unsplash.com/photo-1588444839138-eb6a50ae0abb?w=600" alt="Aretes Brillo" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Aretes "Rocío de Estrellas"</h3>
+                    <p class="text-gray-500 text-sm mb-3">Elegancia minimalista para iluminar su rostro.</p>
+                    <span class="text-rose-600 font-bold text-lg">$25.00</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container h-64 mb-4">
+                        <img src="https://images.unsplash.com/photo-1589674781757-4a04d7d52726?w=600" alt="Anillo Corazón" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-luxury text-xl font-bold mb-1">Anillo "Promesa"</h3>
+                    <p class="text-gray-500 text-sm mb-3">Ajustable, con un diseño de corazón entrelazado.</p>
+                    <span class="text-rose-600 font-bold text-lg">$20.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACTO & FOOTER -->
+    <footer class="bg-white py-16 px-4 border-t border-rose-100">
+        <div class="container mx-auto max-w-4xl text-center">
+            <div class="mb-8">
+                <h2 class="font-luxury text-3xl gold-text mb-2">AMORBOX</h2>
+                <div class="w-24 h-px bg-rose-200 mx-auto mb-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm tracking-widest text-gray-600 uppercase mb-12">
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-map-marker-alt text-rose-400 mb-2"></i>
+                    <span>Av. Andahuaylas</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fab fa-whatsapp text-rose-400 mb-2"></i>
+                    <span>987654417</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fab fa-facebook text-rose-400 mb-2"></i>
+                    <span>AmorBox Oficial</span>
+                </div>
+            </div>
+            
+            <p class="text-gray-400 text-xs italic">© 2024 AmorBox - El arte de regalar con el corazón.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
